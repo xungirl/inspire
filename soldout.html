@@ -358,6 +358,13 @@
     @media (max-width: 480px) {
       .card { padding: 28px 22px 24px; }
     }
+
+    /* ── CONTACT LINK / NAV ON PHONES ─────────────────── */
+    nav.main-nav a.nav-contact { color: var(--gold-light); }
+    @media (max-width: 480px) {
+      nav.main-nav { gap: 18px; padding: 14px 12px; flex-wrap: wrap; }
+      nav.main-nav a { letter-spacing: .14em; font-size: .68rem; }
+    }
   </style>
 </head>
 <body>
@@ -365,6 +372,7 @@
   <nav class="main-nav">
     <a href="index.html">Workshops</a>
     <a href="portfolio.html">Portfolio</a>
+    <a href="mailto:jenny890429us@gmail.com?subject=Workshop%20Inquiry" class="nav-contact">Contact Jenny</a>
   </nav>
 
   <header>

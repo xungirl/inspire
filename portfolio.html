@@ -408,6 +408,13 @@
       * { animation: none !important; transition: none !important; }
       figure { opacity: 1; transform: none; }
     }
+
+    /* ── CONTACT LINK / NAV ON PHONES ─────────────────── */
+    nav:not(.tabs) a.nav-contact { color: var(--gold-light); }
+    @media (max-width: 480px) {
+      nav:not(.tabs) { gap: 18px; padding: 14px 12px; flex-wrap: wrap; }
+      nav:not(.tabs) a { letter-spacing: .14em; font-size: .68rem; }
+    }
   </style>
 </head>
 <body>
@@ -415,6 +422,7 @@
   <nav>
     <a href="index.html">Workshops</a>
     <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="mailto:jenny890429us@gmail.com?subject=Workshop%20Inquiry" class="nav-contact">Contact Jenny</a>
   </nav>
 
   <header>
